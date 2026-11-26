@@ -1,0 +1,6 @@
+@Usermanagment_HostAddress = http://localhost:5160
+
+GET {{Usermanagment_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

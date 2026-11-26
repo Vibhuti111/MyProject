@@ -1,0 +1,23 @@
+@model Usermanagment.Web.Models.CreateUserViewModel
+<div asp-validation-summary="ModelOnly" class="text-danger"></div>
+<div class="mb-3">
+	<label asp-for="Username" class="form-label"></label>
+	<input asp-for="Username" class="form-control" />
+	<span asp-validation-for="Username" class="text-danger"></span>
+</div>
+<div class="mb-3">
+	<label asp-for="Password" class="form-label"></label>
+	<input asp-for="Password" class="form-control" />
+	<span asp-validation-for="Password" class="text-danger"></span>
+</div>
+<div class="mb-3">
+	<label asp-for="Role" class="form-label"></label>
+	<select asp-for="Role" class="form-select">
+		<option value="User">User</option>
+		<option value="Admin">Admin</option>
+	</select>
+</div>
+<div class="form-check mb-3">
+	<input asp-for="IsActive" class="form-check-input" />
+	<label asp-for="IsActive" class="form-check-label"></label>
+</div>

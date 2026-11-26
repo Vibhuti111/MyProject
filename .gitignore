@@ -1,0 +1,20 @@
+# Build output
+**/bin/
+**/obj/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# Test results and local tooling
+TestResults/
+*.nupkg
+
+# Local configuration and secrets
+**/appsettings.Local.json
+**/secrets.json
+
+# OS files
+.DS_Store
+Thumbs.db
